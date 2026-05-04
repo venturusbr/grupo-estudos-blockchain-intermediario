@@ -14,29 +14,29 @@ Nosso cronograma está organizado em 15 sessões técnicas, com demonstrações 
 
 ## Cronograma de Sessões Quinzenais
 
-### Fase 1: Arquitetura Empresarial (Abril - Maio)
+### Fase 1: Arquitetura Empresarial
 * Sessão 01: Hyperledger Besu - Configuração de redes privadas e consenso IBFT 2.0.
 * Sessão 02: Privacidade de Dados - Transações privadas e grupos de privacidade.
 * Sessão 03: Interoperabilidade - Conexão entre redes privadas e redes públicas (L2s).
 
-### Fase 2: Economia Web3 e RWA (Junho - Julho)
+### Fase 2: Economia Web3 e RWA
 * Sessão 05: DeFi Corporativo - Implementação de AMMs e Pools para ativos internos.
 * Sessão 06: Real World Assets (RWA) - Tokenização de ativos sob normas de conformidade.
 * Sessão 07: Oráculos e Dados - Integração de APIs legadas com redes blockchain.
 * Sessão 08: Pontes (Bridges) - Interoperabilidade entre a rede da empresa e Mainnets.
 
-### Fase 3: Cybersegurança e Auditoria (Agosto - Setembro)
+### Fase 3: Cybersegurança e Auditoria
 * Sessão 09: Vetores de Ataque - Reentrancy, Overflow e Manipulação de Oráculo.
 * Sessão 10: Ferramentas de Auditoria - Uso do Eagle Audit no CI/CD.
 * Sessão 11: Testes de Invariantes - Fuzzing avançado com Foundry.
 * Sessão 12: Security Operations (SecOps) - Monitoramento e resposta a incidentes.
 
-### Fase 4: Novas Fronteiras e Deploy (Outubro)
+### Fase 4: Novas Fronteiras e Deploy
 * Sessão 13: AI Agents + Web3 - Integração de agentes autônomos com execução financeira.
 * Sessão 14: Hyperledger Fabric - Arquitetura de canais para isolamento total de dados.
 * Sessão 15: Cloud & DevOps - Deploy em Kubernetes e monitoramento via Grafana.
 
-### Evento de Encerramento (Novembro)
+### Evento de Encerramento
 * Demo Day: Apresentação do projeto final desenvolvido pelos grupos ao longo do ano.
 
 ---
