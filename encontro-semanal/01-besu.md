@@ -10,14 +10,15 @@
 Abaixo estão os materiais selecionados para aprofundamento técnico:
 
 * **Fundamentos do Besu:**
-    * [Introdução ao Hyperledger Besu (Documentação Oficial)](https://besu.hyperledger.org/en/stable/Concepts/Introduction/) — *Documentação (Visão Arquitetural)*
-    * [Redes Públicas vs. Privadas no Besu](https://besu.hyperledger.org/en/stable/Concepts/Privacy/Privacy-Overview/) — *Artigo Técnico*
+    * [Introdução ao Hyperledger Besu](https://medium.com/@yukeshbaski/hyperledger-besu-explained-bc5d37279ab2) — *Artigo*
+    * [O que é Hyperledger Besu](https://www.bbchain.com.br/pt/blockchain-blog/apresentando-o-hyperledger-besu-seu-guia-sobre-o-que-é-e-como-funciona-bbchain-blockchainlab) — *Artigo*
+    * [Besu para redes públicas](https://besu.hyperledger.org/public-networks) - *Documentação*
+    * [Besu para redes permissionadas](https://besu.hyperledger.org/private-networks) - *Documentação*
 * **Mecanismo de Consenso:**
-    * [Como funciona o IBFT 2.0?](https://besu.hyperledger.org/en/stable/Concepts/Consensus-Protocols/IBFT/) — *Explicação Técnica*
-    * [Entendendo Tolerância a Falhas Bizantinas (BFT)](https://www.youtube.com/watch?v=NidOAtK_3XU) — *Vídeo Educativo*
+    * [Como funciona o IBFT 2.0?](https://goquorum.readthedocs.io/Consensus/ibft/ibft/) — *Explicação Técnica*
+    * [Entendendo Tolerância a Falhas Bizantinas (BFT)](https://www.youtube.com/watch?v=_e4wNoTV3Gw) — *Vídeo Educativo*
 * **Configuração e Prática:**
-    * [Configurando uma rede privada com IBFT 2.0](https://besu.hyperledger.org/en/stable/Tutorials/Private-Network/Create-IBFT-Network/) — *Tutorial Passo a Passo*
-    * [Arquivo de Configuração Besu (TOML)](https://besu.hyperledger.org/en/stable/HowTo/Configure/Configure-Besu/) — *Referência de Parâmetros*
+    * [Operando e extendendo Hyperledger Besu Ethereum Client](https://www.youtube.com/watch?v=4pCxwuNRaKg) — *Tutorial Passo a Passo*
 
 ---
 
