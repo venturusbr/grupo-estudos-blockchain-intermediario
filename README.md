@@ -15,8 +15,8 @@ Nosso cronograma está organizado em 15 sessões técnicas, com demonstrações 
 ## Cronograma de Sessões Quinzenais
 
 ### Fase 1: Arquitetura Empresarial
-* Sessão 01: Hyperledger Besu - Configuração de redes privadas e consenso IBFT 2.0.
-* Sessão 02: Privacidade de Dados - Transações privadas e grupos de privacidade.
+* [Sessão 01: Hyperledger Besu - Configuração de redes privadas e consenso IBFT 2.0.](encontro-semanal/01-besu.md)
+* [Sessão 02: Privacidade de Dados - Transações privadas e grupos de privacidade.](encontro-semanal/02-privacidade.md)
 * Sessão 03: Interoperabilidade - Conexão entre redes privadas e redes públicas (L2s).
 
 ### Fase 2: Economia Web3 e RWA
