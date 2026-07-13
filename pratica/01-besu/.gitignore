@@ -1,0 +1,4 @@
+# Ignorar dados de execução dos nós e chaves geradas
+data/
+config/
+docker-compose.yml

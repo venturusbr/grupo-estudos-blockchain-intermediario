@@ -24,6 +24,9 @@ Abaixo estão os materiais selecionados para aprofundamento técnico:
 
 ### Atividades de Fixação
 
+> [!NOTE]
+> **Laboratório Prático:** Para experimentar estes conceitos em um ambiente simulado com 4 nós validadores usando Docker Compose, consulte a pasta de [Prática 01 (Hyperledger Besu)](../pratica/01-besu/README.md).
+
 #### **Semana A: Arquitetura e Consenso**
 1.  **Mecânica do IBFT 2.0:** Com base na documentação oficial, explique o papel dos "Validadores". Por que este mecanismo elimina a necessidade de mineração (Proof of Work) e como isso impacta o consumo de energia da rede?
 2.  **Finalidade Imediata:** O que significa dizer que o IBFT 2.0 possui "finalidade imediata" (immediate finality)? Compare esse conceito com a "finalidade probabilística" do Ethereum Mainnet (PoW/PoS).
